@@ -85,14 +85,17 @@ Screenshots of the application interface and its practical sessions will be adde
 | Mai         | Session 09 – Wavelet Transform  |
 
 ## Download
+## Download
 
-**Windows Desktop Version:**
+**Windows Desktop Application – PixelLab.exe**
 
-[Download PixelLab for Windows](https://drive.google.com/file/d/1euFuco8Uw5lh1JyqqvqUTVRnxsVKMnRE/view?usp=sharing)
+[Download PixelLab.exe](https://drive.google.com/file/d/19tqIHgMg167gECs2acZPCyePDMIkFoYl/view?usp=sharing)
 
+Download the executable file and run it on Windows.
 ## GitHub Repository
 
 [PixelLab – GitHub Repository](https://github.com/nourhanateyagamal-jpg/PixelLab)
+
 
 ---
 
